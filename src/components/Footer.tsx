@@ -19,7 +19,7 @@ export const Footer: React.FC<FooterProps> = ({
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
               <img 
-                src="/public/assets/aistudio/sidhi_48fff809.png" 
+                src="assets/aistudio/sidhi_48fff809.png" 
                 alt="Sidhi Enterprises" 
                 className="h-12 w-auto object-contain"
               />

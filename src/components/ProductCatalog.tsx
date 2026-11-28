@@ -61,7 +61,7 @@ export const ProductCatalog: React.FC<ProductCatalogProps> = ({
                   {/* Clean unboxed metadata with Sidhi Enterprises Brand Seal */}
                   <div className="flex items-center gap-2 mb-2">
                     <img 
-                      src="/public/assets/aistudio/sidhi_48fff809.png" 
+                      src="/assets/aistudio/sidhi_48fff809.png" 
                       alt="Sidhi Enterprises" 
                       className="h-6 w-auto object-contain"
                     />

@@ -72,7 +72,7 @@ export const WellnessKitSpotlight: React.FC<WellnessKitSpotlightProps> = ({
                 {/* Unboxed Metadata with Sidhi Enterprises Brand Mark */}
                 <div className="flex items-center gap-2 mb-2">
                   <img 
-                    src="/public/assets/aistudio/sidhi_48fff809.png" 
+                    src="assets/aistudio/sidhi_48fff809.png" 
                     alt="Sidhi Enterprises" 
                     className="h-7 w-auto object-contain"
                   />

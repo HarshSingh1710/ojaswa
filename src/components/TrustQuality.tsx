@@ -76,7 +76,7 @@ export const TrustQuality: React.FC = () => {
           <div className="md:col-span-5 flex justify-center">
             <div className="max-w-xs p-4 bg-[#FCFAF5] border border-[#CBD6C1] rounded-2xl shadow-sm">
               <img 
-                src="/public/assets/aistudio/58ef228f-7bc9-4d12-806a-6d79b816bce3_cfb710bf.png" 
+                src="assets/aistudio/58ef228f-7bc9-4d12-806a-6d79b816bce3_cfb710bf.png" 
                 alt="Sidhi Enterprises and OJASWA Brand Seal" 
                 className="w-full h-auto object-contain max-h-56"
               />

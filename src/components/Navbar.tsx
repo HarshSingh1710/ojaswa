@@ -34,7 +34,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           aria-label="OJASWA by Sidhi Enterprises"
         >
           <img 
-            src="/public/assets/aistudio/sidhi_48fff809.png" 
+            src="assets/aistudio/sidhi_48fff809.png" 
             alt="Sidhi Enterprises Emblem" 
             className="h-10 w-auto object-contain"
           />
