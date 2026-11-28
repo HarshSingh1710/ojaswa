@@ -1,6 +1,7 @@
 import React from 'react';
 import { BOTANICAL_INGREDIENTS } from '../data/products';
 import { Check, ShieldCheck, MapPin } from 'lucide-react';
+import botanicalHerbsImage from '../assets/images/botanical_herbs_ingredients_1793008091385.jpg';
 
 export const BotanicalTransparency: React.FC = () => {
   return (
@@ -25,7 +26,7 @@ export const BotanicalTransparency: React.FC = () => {
         <div className="mb-14 rounded-3xl overflow-hidden border border-[#CBD6C1] shadow-md relative bg-[#FAF8F2]">
           <div className="aspect-[16/9] sm:aspect-[21/9] w-full relative">
             <img 
-              src="/src/assets/images/botanical_herbs_ingredients_1793008091385.jpg" 
+              src={botanicalHerbsImage}
               alt="Raw Ayurvedic ingredients: Ashwagandha, Himalayan Shilajit, Kashmiri Kesar, Gokshura" 
               className="w-full h-full object-cover object-center"
               referrerPolicy="no-referrer"

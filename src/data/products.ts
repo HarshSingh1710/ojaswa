@@ -1,5 +1,10 @@
 import { Product } from '../types';
 
+import wellnessKitImage from '../assets/images/ojaswa_wellness_kit_sidhi_1793010499750.jpg';
+import xlOilImage from '../assets/images/ojaswa_xl_oil_sidhi_1793010500431.jpg';
+import goldCapsulesImage from '../assets/images/ojaswa_gold_capsules_sidhi_1793010503463.jpg';
+import goldPowderImage from '../assets/images/ojaswa_gold_powder_sidhi_1793010502567.jpg';
+
 export const WELLNESS_KIT: Product = {
   id: 'ojaswa-tri-system-kit',
   name: 'OJASWA Complete Wellness Kit',
@@ -11,7 +16,7 @@ export const WELLNESS_KIT: Product = {
   reviewCount: 384,
   tag: 'Recommended Complete Regimen',
   size: 'XL Oil (100ml) + 60 Capsules + Powder (100g)',
-  image: '/src/assets/images/ojaswa_wellness_kit_sidhi_1793010499750.jpg',
+  image: wellnessKitImage,
   shortDescription: 'The comprehensive 3-step Ayurvedic vitality ritual combining topical cellular stimulation with daytime sustained vigor and nocturnal restorative Rasayana.',
   fullDescription: 'Crafted under the auspices of Sidhi Enterprises, the OJASWA Complete Wellness Kit unites ancient Rasayana wisdom with contemporary purity. By synergizing external rejuvenation through OJASWA XL Oil, cellular stamina via OJASWA Gold Capsules, and deep metabolic nourishment with OJASWA Gold Powder, this system addresses the root cause of vitality depletion without artificial stimulants or dependency.',
   benefits: [
@@ -53,7 +58,7 @@ export const INDIVIDUAL_PRODUCTS: Product[] = [
     reviewCount: 247,
     tag: 'External Elixir',
     size: '100ml / 3.4 fl oz',
-    image: '/src/assets/images/ojaswa_xl_oil_sidhi_1793010500431.jpg',
+    image: xlOilImage,
     shortDescription: 'Slow-infused botanical massage oil with Bala, Ashwagandha, and Cold-Pressed Black Sesame to invigorate microcirculation and soothe fatigued tissues.',
     fullDescription: 'Formulated in accordance with the classical Taila Paka Vidhi method, OJASWA XL Oil undergoes a meticulous 72-hour slow herb-decoction process. The pure sesame oil base acts as an ideal carrier (Yogavahi), delivering the active lipophilic phyto-nutrients of Bala, Shatavari, and Ashwagandha deep into underlying dermal tissues.',
     benefits: [
@@ -92,7 +97,7 @@ export const INDIVIDUAL_PRODUCTS: Product[] = [
     reviewCount: 312,
     tag: 'Internal Stamina',
     size: '60 Vegetarian Capsules (30-day supply)',
-    image: '/src/assets/images/ojaswa_gold_capsules_sidhi_1793010503463.jpg',
+    image: goldCapsulesImage,
     shortDescription: 'Potent vitality capsules combining certified Himalayan Shilajit, KSM-66 Ashwagandha, and micro-refined Swarna Bhasma for enduring energy.',
     fullDescription: 'OJASWA Gold Capsules provide sustained, non-jittery energy by supporting mitochondrial efficiency and hormone equilibrium. Unlike caffeine or synthetic stimulants that exhaust the adrenal glands, this adaptogenic formula fortifies the bodys innate resilience against physical fatigue, stress, and mental drain.',
     benefits: [
@@ -131,7 +136,7 @@ export const INDIVIDUAL_PRODUCTS: Product[] = [
     reviewCount: 189,
     tag: 'Restorative Blend',
     size: '100g / 3.5 oz (approx. 25 servings)',
-    image: '/src/assets/images/ojaswa_gold_powder_sidhi_1793010502567.jpg',
+    image: goldPowderImage,
     shortDescription: 'Traditional powdered herbal elixir infused with pure Kashmiri Saffron, Gokshura, and Shatavari to foster deep restorative sleep and Ojas synthesis.',
     fullDescription: 'In classical Ayurveda, Ojas is the finest essence of digestion and metabolism, synthesized during the deep phases of restful sleep. OJASWA Gold Powder is formulated to be taken in the evening, gently pacifying aggravated Vata and Pitta doshas while delivering potent botanical nourishment that leaves you refreshed and energized upon waking.',
     benefits: [
